@@ -22,7 +22,7 @@
                             </div>
                             <div class="card-body">
                                 <h4>SMKN 4 Tasikmalaya Gelar Job Fair 2023, Harapkan Angka Pengangguran di Tasikmalaya Berkurang</h4>
-                                <a href="/berita" class="btn btn-outline-secondary">Baca Selengkapnya</a>
+                                <a href="/berita" class="btn btn-outline-success">Baca Selengkapnya</a>
                             </div>
                         </div>
                     </div>
@@ -33,7 +33,7 @@
                             </div>
                             <div class="card-body">
                                 <h4>Tujuh Siswa SMKN 4 Tasikmalaya Raih Beasiswa dari Yayasan Astra Honda Motor</h4>
-                                <a href="/berita" class="btn btn-outline-secondary">Baca Selengkapnya</a>
+                                <a href="/berita" class="btn btn-outline-success">Baca Selengkapnya</a>
                             </div>
                         </div>
                     </div>
@@ -44,7 +44,7 @@
                             </div>
                             <div class="card-body">
                                 <h4>Honda Resmikan Safety Riding Lab di SMKN 4 Tasikmalaya, Ciptakan Bibit Keselamatan di Jawa Barat.</h4>
-                                <a href="/berita" class="btn btn-outline-secondary">Baca Selengkapnya</a>
+                                <a href="/berita" class="btn btn-outline-success">Baca Selengkapnya</a>
                             </div>
                         </div>
                     </div>
@@ -60,33 +60,33 @@
                     <div class="col-3">
                         <div class="card">
                             <div class="card-header">
-                                <img width="100%" src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4nraGIrm2roBicnKOIdBqTiBmXTKHiErvMDkE03Oy8YclM6YDoao1vcrLZJnuQ-4vR5aHoemHAd9AY12KQfGDAzsDcGETnBOtl6qzaL9S_1eMlc1wraJ2c7D3bIMGjsEHhwxQHwv5w=s680-w680-h510-rw" alt="Bootstrap">
+                                <img width="100%" src="https://i.ytimg.com/vi/lm2t_91cFkQ/maxresdefault.jpg" alt="Bootstrap">
                             </div>
                         </div>
                     </div>
                     <div class="col-3">
                         <div class="card">
                             <div class="card-header">
-                                <img width="100%" src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4noMkDGUCg7qUxwyiBTaVNUdYGt6MeKC7hMAIxFwYOqXINpr_NojQnB8JNWGdrmn2QgzzD5WJBJ_EO-BZI2u0fbkRWUT6m2h_ZwBJ0T41RH4B256BOJjjjKJLmieKVInUOWpXozx=s680-w680-h510-rw" alt="Bootstrap">
+                                <img width="100%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbVMsmoNFq98flgk-e7srUCZw9iku8jDYcwQ&s" alt="Bootstrap">
                             </div>
                         </div>
                     </div>
                     <div class="col-3">
                         <div class="card">
                             <div class="card-header">
-                                <img width="100%" src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4npCPRvD9lUJAlowLYD_aC6gDS8n9wDdYfA82oHDOAjmnyxsU5zkmz0JnmzKGUfxKJAqKVqE56jXaHP7yrM_6WS_76MK7w4Cwp2xc7b5YoARS6IycNDz8hBZ5f1nsuxhtrP2YyF9=s680-w680-h510-rw" alt="Bootstrap">
+                                <img width="100%" src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4npBZx_mQU1UUW0VigNSkiM8wrvMCcdg6qimTvKB834xVClVg9jUC5HVniRDCpSHoIP-eYoiN5i8wAsvrNjwTWOHmbGXJXkmH7Jx5e1cKAHynb6sThbLQmRLLzApQTpVD9sr6UY=s680-w680-h510-rw" alt="Bootstrap">
                             </div>
                         </div>
                     </div>
                      <div class="col-3">
                         <div class="card">
                             <div class="card-header">
-                                <img width="100%" src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4nqgvFlARvHZ1pl4maiSwYPYnK3mKacAmRewu9RC4BCUgEbKEJN6SgufBfDoYZpRzIvent4brNJwwNJpZ-Wzc8zYi5LgtLYabh7rpYcEAOCo13CRjhjc-0WpNstEtSEpSzoJOrU=s680-w680-h510-rw" alt="Bootstrap">
+                                <img width="100%" src="https://www.smkn4-tsm.sch.id/images/sarpras/prasarana/large/11/tp1.jpg" alt="Bootstrap">
                             </div>
                         </div>
                     </div>
                     <div class="col-3 width='120' my-2">
-                    <a href=" " class="btn btn-outline-secondary">Lihat Lebih Banyak</a>
+                    <a href=" " class="btn btn-outline-danger">Lihat Lebih Banyak</a>
                     </div>
                 </div>
             </div>

@@ -1,7 +1,7 @@
 
         <div class="row">
             <div class="col-md-12">
-                <nav class="navbar  bg-primary-subtle navbar-expand-lg bg-body-tertiary my-4 rounded-3 shadow">
+                <nav class="navbar  bg-success-subtle navbar-expand-lg bg-body-tertiary my-4 rounded-3 shadow">
                     <div class="container-fluid">
                         <a class="navbar-brand" href="#">
                             <img src="https://lh6.googleusercontent.com/proxy/J0uUgN9rljxwFf9UmlAP1z5COJfb0t5Y5DMSdr5AhvayemVcRVMF8PAbUOEM-4nwGnCZsNm6Vy4X2ppOnx0SKyU" alt="Bootstrap" width="50" height="50"> SMKN 4 Tasikmalaya

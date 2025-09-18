@@ -30,8 +30,8 @@
 
       <!-- poto 3 -->
       <div class="col-6 col-md-4 col-lg-3">
-        <a href="https://lh3.googleusercontent.com/gps-cs-s/AC9h4npCPRvD9lUJAlowLYD_aC6gDS8n9wDdYfA82oHDOAjmnyxsU5zkmz0JnmzKGUfxKJAqKVqE56jXaHP7yrM_6WS_76MK7w4Cwp2xc7b5YoARS6IycNDz8hBZ5f1nsuxhtrP2YyF9=s680-w680-h510-rw" target="_blank">
-          <img src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4npCPRvD9lUJAlowLYD_aC6gDS8n9wDdYfA82oHDOAjmnyxsU5zkmz0JnmzKGUfxKJAqKVqE56jXaHP7yrM_6WS_76MK7w4Cwp2xc7b5YoARS6IycNDz8hBZ5f1nsuxhtrP2YyF9=s680-w680-h510-rw" class="gallery-img" alt="">
+        <a href="https://www.smkn4-tsm.sch.id/images/sarpras/prasarana/large/11/tp1.jpg" target="_blank">
+          <img src="https://www.smkn4-tsm.sch.id/images/sarpras/prasarana/large/11/tp1.jpg" class="gallery-img" alt="">
         </a>
       </div>
 

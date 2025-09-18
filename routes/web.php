@@ -1,26 +1,12 @@
 <?php
 
 use App\Http\Controllers\EkstraController;
+use App\Http\Controllers\ProfilController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('index');
 });
 
-Route::get('/index', function () {
-    return view('index');
-});
-
-Route::get('/profil', function () {
-    return view('profil');
-});
-
-Route::get('/galeri', function () {
-    return view('galeri');
-});
-
-Route::get('/ekstra', [EkstraController::class,'index']);
-
-Route::get('/berita', function () {
-    return view('berita');
-});
+Route::get('/ekstra', [EkstraController::class,'ekstra']);
+Route::get('/profil', [ProfilController::class,'profil']);
