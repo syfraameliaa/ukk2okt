@@ -16,24 +16,20 @@
                 <h2 class="d-flex justify-content-center">Ekstakurikuler</h2>
                 <div class="row">
                     @foreach ($data as $item)
-                    <div class="col-3">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="{{ $item->image}}" alt="Bootstrap">
-                            </div>
-                            <div class="card-body">
-                                {{ $item->nama_ekstra}}
+                    <div class="col-md-4">
+                        <div class="card h-100 bg-transparent border-0 shadow-sm">
+                            <div class="card-body text-center">
+                                <img width="50%" src="{{ $item->image}}" alt="Bootstrap">
+                                <h5 class="card-title">{{ $item->nama_ekstra}}</h5>
                             </div>
                         </div>
                     </div>
                     @endforeach
-                </div>
             </div>
         </div>
-          <!-- end ekstra -->
-
+        </div>
     </div>
-
+    <!-- end ekstra -->
     <x-footer /> 
     
     <script src="assets/js/bootstrap.bundle.min.js"></script>

@@ -4,141 +4,171 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/bs.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <title>Website Resmi SMKN 4 Tasikmalaya</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <title>SMKN 4 Tasikmalaya</title>
 </head>
 <body>
-    <x-navbar />
+    <x-navbar/>
     <div class="container">
-        <!-- SECTION BERITA -->
-        <div class="row my-3" >
+      <!-- sambutan -->
+      <h4 class="my-2">Sambutan<br> Kepala Sekolah</h4>
+      <div class="card mb-3 my-3 border-0" style="width: 100%;">
+        <div class="row g-0">
+          <div class="col-md-4">
+            <img width="375px" src="https://smkn4tsm-frida.vercel.app/_nuxt/kepalasekolah.CDMQ7SQv.png" class="img-fluid rounded-start" alt="...">
+          </div>
+          <div class="col-md-8">
+            <div class="card-body">
+              <h4 class="card-title">Kurniawan S.Pd, M.Pd</h4><br>
+              <p class="card-text">Assalamualaikum Warahmatullahi Wabarakatuh</p>
+                <p>Segala puji dan syukur kita panjatkan kehadirat Allah SWT, semoga kita semua ada dalam lindungan-Nya. Dan atas perkenan-Nya pula kami dapat menghadirkan website SMK Negeri 4 Tasikmalaya ini. Kami berharap dengan adanya website di SMK Negeri 4 Tasikmalaya ini para pengunjung dapat mengenal lebih jauh tentang sekolah kami sehingga dapat mempererat tali silaturrahmi antara sekolah dengan masyarakat demi kemajuan kita bersama. Tiada gading yang tak retak, website kami ini masih dalam proses pengembangan, masih banyak kekurangan yang harus kami perbaiki. Kritik dan sarannya yang membangun sangat kami harapkan untuk pengembangan ke depan.</p>
+                <p>Akhirnya, saya mengucapkan terimakasih yang sebesar-besarnya kepada semua pihak yang tidak dapat disebutkan satu segala bantuan dan persatu atas fasilitasnya yang telah diberikan semoga semua yang kita lakukan bermanfaat bagi masyarakat.</p>
+                <p>Wassalamu'alaikum Warahmatullahi Wabarakatuh.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+     <!-- tutup sambutan -->
+      
+        <!-- berita -->
+        <div class="row my-2">
             <div class="col-12">
-                <h2 class="d-flex justify-content-center">Berita</h2>
+                <h2 class="text-center fw-bold">Berita</h2>
+            </div>
+            <div class="row">
+                <div class="col-6 my-3">
+                    <div class="card border-0" style="width: 40rem;">
+                        <img src="https://ruangatas.com/wp-content/uploads/2023/10/Picsart_23-10-12_16-15-19-734-scaled.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">SMKN 4 Tasikmalaya Gelar Job Fair 2023, Harapkan Angka Pengangguran di Tasikmalaya Berkurang</h5>
+                            <a href="https://ruangatas.com/smkn-4-tasikmalaya-gelar-job-fair-2023-harapkan-angka-pengangguran-di-tasikmalaya-berkurang/" class="btn btn-outline-success">Lihat Berita</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 my-3">
+                    <div class="card border-0" style="width: 40rem;">
+                        <img src="https://img.inews.co.id/media/600/files/networks/2024/10/07/e5a0d_penyuluhan.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Polsek Cibeureum Sosialisasikan Larangan Knalpot Brong dan Geng Motor di SMKN 4 Kota Tasikmalaya</h5>
+                      <a href="https://tasikmalaya.inews.id/read/502735/polsek-cibeureum-sosialisasikan-larangan-knalpot-brong-dan-geng-motor-di-smkn-4-kota-tasikmalaya" class="btn btn-outline-success">Lihat Berita</a>
+                    </div>
+                  </div>
+            </div>
+        </div>
+      </div>
+      <!-- tutup berita -->
+
+      <!-- kk -->
+      <section id="konsentrasi-keahlian" class="py-5 ">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="fw-bold">Konsentrasi Keahlian</h2>
+            <p class="text-muted">Program Keahlian yang tersedia di SMKN 4 Tasikmalaya</p>
+          </div>
+
+          <div class="row g-4">
+            <!-- PPLG -->
+            <div class="col-md-4">
+              <div class="card h-100 shadow border border-success">
+                <div class="card-body text-center">
+                  <img width="70px" src="https://smkn4tsm-frida.vercel.app/_nuxt/pplg.DhbRSnK2.png" alt="">
+                  <h5 class="card-title">PPLG</h5>
+                  <p class="card-text small">Pengembangan Perangkat Lunak & Gim</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- DKV -->
+            <div class="col-md-4">
+              <div class="card h-100 shadow border border-warning">
+                <div class="card-body text-center">
+                  <img width="100px" src="https://smkn4tsm-frida.vercel.app/_nuxt/dkv.Btdc-HP2.png" alt="">
+                  <h5 class="card-title">DKV</h5>
+                  <p class="card-text small">Desain Komunikasi Visual</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- TBSM -->
+            <div class="col-md-4">
+              <div class="card h-100 shadow border border-danger">
+                <div class="card-body text-center">
+                  <img width="80px" src="https://smkn4tsm-frida.vercel.app/_nuxt/tbsm.5YZNeyvV.png" alt="">
+                  <h5 class="card-title">TBSM</h5>
+                  <p class="card-text small">Teknik & Bisnis Sepeda Motor</p>
+                </div>
+              </div>
+            </div>
+            <div class="row justify-content-center my-2">
+            <!-- TJKT -->
+            <div class="col-md-4">
+              <div class="card h-100 shadow border border-primary">
+                <div class="card-body text-center">
+                  <img width="90px" src="https://smkn4tsm-frida.vercel.app/_nuxt/tjkt.XeO8V4_I.png" alt="">
+                  <h5 class="card-title">TJKT</h5>
+                  <p class="card-text small">Teknik Jaringan Komputer & Telekomunikasi</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- TOI -->
+            <div class="col-md-4">
+              <div class="card h-100 shadow border border-dark">
+                <div class="card-body text-center">
+                  <img width="90px" src="https://smkn4tsm-frida.vercel.app/_nuxt/toi.BFD6ZBmB.png" alt="">
+                  <h5 class="card-title">TOI</h5>
+                  <p class="card-text small">Teknik Otomasi Industri</p>
+                </div>
+              </div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+       <!-- tutup kk -->
+       <!-- statistik -->
+        <div class="row">
+            <div class="col-12">
+                <h2 class="text-center fw-bold">Statistik</h2>
                 <div class="row">
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="https://ruangatas.com/wp-content/uploads/2023/10/Picsart_23-10-12_16-15-19-734-scaled.jpg" alt="Bootstrap">
-                            </div>
+                    <div class="col-3">
+                        <div class="card text-center  bg-success-subtle shadow-sm mb-3" style="width: 18rem;">
                             <div class="card-body">
-                                <h4>SMKN 4 Tasikmalaya Gelar Job Fair 2023, Harapkan Angka Pengangguran di Tasikmalaya Berkurang</h4>
-                                <a href="/berita" class="btn btn-outline-success">Baca Selengkapnya</a>
+                                <h4 class="card-title">Guru</h4>
+                                <h5 class="card-text">100</h5>
                             </div>
                         </div>
                     </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="https://assets.radartasik.id/main/2024/10/SMKN-4-tasikmalaya-raih-beasiswa-AHM.webp" alt="Bootstrap">
-                            </div>
+                    <div class="col-3">
+                        <div class="card text-center  bg-danger-subtle shadow-sm mb-3" style="width: 18rem;">
                             <div class="card-body">
-                                <h4>Tujuh Siswa SMKN 4 Tasikmalaya Raih Beasiswa dari Yayasan Astra Honda Motor</h4>
-                                <a href="/berita" class="btn btn-outline-success">Baca Selengkapnya</a>
+                                <h4 class="card-title">Siswa</h4>
+                                <h5 class="card-text">1479</h5>
                             </div>
                         </div>
                     </div>
-                    <div class="col-4">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="https://assets.pikiran-rakyat.com/crop/161x67:1054x615/1200x675/photo/2024/05/20/3164864054.jpeg" alt="Bootstrap">
-                            </div>
+                    <div class="col-3">
+                        <div class="card text-center bg-dark text-white shadow-sm mb-3" style="width: 18rem;">
                             <div class="card-body">
-                                <h4>Honda Resmikan Safety Riding Lab di SMKN 4 Tasikmalaya, Ciptakan Bibit Keselamatan di Jawa Barat.</h4>
-                                <a href="/berita" class="btn btn-outline-success">Baca Selengkapnya</a>
+                                <h4 class="card-title">Rombel</h4>
+                                <h5 class="card-text">45</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="card text-center bg-light shadow-sm mb-3" style="width: 18rem;">
+                            <div class="card-body">
+                                <h4 class="card-title">Kompetensi Keahlian</h4>
+                                <h5 class="card-text">5</h5>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-        <!-- TUTUP SECTION BERITA -->
-         <!-- GALERI -->
-          <div class="row my-3">
-            <div class="col-12">
-                <h2 class="d-flex justify-content-center">Galeri</h2>
-                <div class="row">
-                    <div class="col-3">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="https://i.ytimg.com/vi/lm2t_91cFkQ/maxresdefault.jpg" alt="Bootstrap">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-3">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbVMsmoNFq98flgk-e7srUCZw9iku8jDYcwQ&s" alt="Bootstrap">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-3">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4npBZx_mQU1UUW0VigNSkiM8wrvMCcdg6qimTvKB834xVClVg9jUC5HVniRDCpSHoIP-eYoiN5i8wAsvrNjwTWOHmbGXJXkmH7Jx5e1cKAHynb6sThbLQmRLLzApQTpVD9sr6UY=s680-w680-h510-rw" alt="Bootstrap">
-                            </div>
-                        </div>
-                    </div>
-                     <div class="col-3">
-                        <div class="card">
-                            <div class="card-header">
-                                <img width="100%" src="https://www.smkn4-tsm.sch.id/images/sarpras/prasarana/large/11/tp1.jpg" alt="Bootstrap">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-3 width='120' my-2">
-                    <a href=" " class="btn btn-outline-danger">Lihat Lebih Banyak</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- TUTUP GALERI -->
-         <!-- STATISTIK -->
-          <!-- GALERI -->
-          <div class="row my-3">
-            <div class="col-12">
-                <h2 class="d-flex justify-content-center">Statistik</h2>
-                <div class="row">
-                    <div class="col-3">
-                        <div class="card">
-                            <div class="card-body shadow">
-                                <h3>100</h3>
-                                Guru
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-3">
-                        <div class="card">
-                            <div class="card-body shadow">
-                                <h3>1479</h3>
-                                Siswa
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-3">
-                        <div class="card">
-                            <div class="card-body shadow">
-                                <h3>45</h3>
-                                Rombel
-                            </div>
-                        </div>
-                    </div>
-                     <div class="col-3">
-                        <div class="card">
-                            <div class="card-body shadow">
-                                <h3>5</h3>
-                                Kompetensi Keahlian
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- TUTUP STATISTIK -->
-    </div>
-    
-    <x-footer />
-    
-    <script src="vendor/js/bootstrap.bundle.min.js"></script>
+        <!-- tutup statistik -->
+      </div>
+      <x-footer />
 
 </body>
 </html>
